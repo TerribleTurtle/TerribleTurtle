@@ -1,7 +1,7 @@
 I'm TerribleTurtles. I build developer tools, web apps, and game utilities when something seems worth making, and I contribute upstream fixes and architecture work to open-source apps I use every day.
 
 ### Selected Work
-- **[spt-il2cpp-doctor](https://github.com/TerribleTurtle/spt-il2cpp-doctor):** .NET 10 CLI and Roslyn analyzers with IDE CodeFixes for migrating Single Player Tarkov 4.1 client mods to 5.0 IL2CPP.
+- **[spt-il2cpp-doctor](https://github.com/TerribleTurtle/spt-il2cpp-doctor):** Offline, read-only .NET 10 CLI for inspecting native targets, auditing mods, and onboarding or upgrading Single Player Tarkov 5.0 IL2CPP client mods (with an optional gap-filling IDE companion).
 - **[spt-data-diff](https://github.com/TerribleTurtle/spt-data-diff):** .NET 10 CLI and NuGet library for diffing SPT data across versions (3.11–5.0) and scanning mod source for broken or changed IDs.
 - **[clonebay](https://github.com/TerribleTurtle/clonebay):** Browser-only EVE Online multibox dashboard in TypeScript with PKCE OAuth and no backend.
 - **[KeysInLoot](https://github.com/TerribleTurtle/KeysInLoot):** Adaptive container and world key loot progression mod for SPT 4.1.x (.NET 10), supporting Solo and FIKA Co-op.
